@@ -1,0 +1,4 @@
+question,ground_truth
+What is self-attention?,Self-attention relates different positions of a single sequence to compute a representation.
+What is multi-head attention?,Multi-head attention allows the model to attend to information from different representation subspaces.
+Why is self-attention useful?,Self-attention enables modeling long-range dependencies efficiently.
